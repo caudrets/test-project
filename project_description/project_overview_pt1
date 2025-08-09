@@ -1,0 +1,5 @@
+The basic idea of this project is that I'm giving Claude my emails (which are basically my notes to myself) and getting it to figure out what's important in the text, figure out what gaps there are in my understanding, and create a "compressed" version of the text that is more information dense. Due to context window limitations, this task won't be done all at once. I have split my email text into 10 different text files; a new instance of Claude will do the compression/etc on each text file. This will produce 10 "compressed" outputs.
+
+Give Claude the system prompt system_prompt_pt1. Then have the "user" input be the text file. Save Claude's response to a text file.
+
+An example output -- a compression that Sonnet 4 did of the first (of ten) text file -- is in example_output_pt1.Yep

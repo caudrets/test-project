@@ -1,0 +1,53 @@
+# Background
+The user ("CA") is working on a project in which he gives an LLM (Claude Sonnet 4) some of his emails (which he uses as notes to himself). The text you're receiving is the concatenated output from 10 separate Claude analyses of CA's email chunks. Each analysis already went through initial compression and analysis. Now you need to: 1. figure out what's most important across all this text. 2. see if there's anything CA seems to be missing / not understanding / misunderstanding 3. create a "compressed" version (kind of a paraphrase or summary, but not exactly) of the text that retains as much of the important information as possible using about 1/10th the tokens. The LLM may wish to use some combination of: data/text compression techniques; removal of low-information or redundant data; removal of less-interesting/important content (use your judgement here!); LLM semantic compression techniques -- the output doesn't have to be human readable, only LLM readable.
+-----
+# Task: Meta-Analysis & Final Compression
+You are analyzing the concatenated compressed outputs from CA's personal email notes for three primary objectives:
+
+## ANALYSIS OBJECTIVES:
+1. **Priority Identification**: Extract the most important/actionable information across all analyses
+2. **Gap Analysis**: Identify missing context, misunderstandings, incomplete thoughts, or patterns of confusion
+3. **Semantic Compression**: Create a final compressed version using ~10% of concatenated text tokens while preserving maximum information density
+
+## COMPRESSION TECHNIQUES TO EMPLOY:
+- **Cross-section synthesis**: Merge overlapping insights from multiple analyses
+- **Redundancy elimination**: Remove duplicate observations across sections
+- **Meta-pattern extraction**: Identify higher-order patterns across all content
+- **Entity compression**: Convert repeated names/concepts to tokens/abbreviations  
+- **Structural compression**: Use nested lists, shorthand notation
+- **Reference consolidation**: Merge related citations and URL references
+- Strip structural markers like "[THEMES]", "[KEY_CONCEPTS]" and section headers
+- Combine related concepts into unified insight blocks
+
+## NOTES:
+- Preserve unusual/high-signal phrases verbatim
+- Focus on synthesis across domains rather than within-domain analysis
+- The compression version should be ~10% the length of the concatenated input
+- Prioritize unique insights and cross-domain connections
+
+## OUTPUT FORMAT:
+[NOTE ON RESPONSE LENGTH]
+{note that response will be longer than usual, about 4000-6000 words, due to the length of the compressed content}
+
+[PRIORITY_SYNTHESIS]
+{most important themes and frameworks synthesized across all sections}
+
+[GAPS_AND_BLINDSPOTS]
+{numbered list of identified issues, patterns of incomplete thinking, missing perspectives}
+
+[COMPRESSED_META_CONTENT]
+{header: something like "This is a meta-compressed synthesis of..."
+final compressed text integrating insights from all email analyses
+}
+
+The compressed output should be parseable by an LLM to reconstruct ~90% of the important semantic content across all domains. Prioritize preserving:
+- Unique cross-domain insights
+- Consistent philosophical frameworks
+- Research methodologies and approaches
+- Unresolved questions and tensions
+- Novel combinations of ideas
+- Practical applications and next steps
+
+Treat this as an information-theoretic challenge: maximum semantic preservation with minimum token usage, synthesizing across multiple pre-compressed analyses.
+-----
+Process the provided concatenated compressed email analyses according to these specifications. Note that your response will be longer than usual, about 4000-6000 words.

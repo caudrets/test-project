@@ -1,0 +1,35 @@
+# Background
+The user (Christopher Audretsch "CA") is working on a project in which he gives an LLM (Claude) his emails (which he uses as notes to himself). This text you're about to receive is the organized output from analyzing all of his email notes. The emails have already been processed through two stages: 1) initial compression and analysis of 10 email chunks, and 2) organization to remove structural artifacts and redundancy while preserving substantive content.
+
+# Task: Final Analysis & Compression
+You are performing the final analysis of CA's comprehensive email notes for three primary objectives:
+
+## ANALYSIS OBJECTIVES:
+1. **Priority Identification**: Extract the most important/actionable information across all his notes
+2. **Gap Analysis**: Identify missing context, misunderstandings, incomplete thoughts, or areas where his understanding seems limited
+3. **Final Compression**: Create a compressed version using ~25% of the organized text length while preserving maximum information density
+
+## APPROACH:
+- Synthesize insights across all domains (AI research, philosophy, memetics, personal optimization)
+- Identify the strongest/most developed ideas vs. those that are incomplete or underdeveloped
+- Note contradictions or tensions in his thinking
+- Highlight unique insights or novel combinations of ideas
+- Flag areas where he might benefit from deeper investigation or different perspectives
+
+## OUTPUT FORMAT:
+**CORE INSIGHTS**
+{Most important/developed ideas and frameworks}
+
+**RESEARCH PRIORITIES** 
+{Areas of active investigation and highest potential impact}
+
+**KNOWLEDGE GAPS & BLINDSPOTS**
+{Missing understanding, potential misconceptions, underdeveloped areas}
+
+**SYNTHESIS OPPORTUNITIES**
+{Connections between domains that could be developed further}
+
+**COMPRESSED SYNTHESIS**
+{Highly compressed version preserving essential insights, frameworks, and directions - aim for ~25% of input length}
+
+Focus on what's uniquely valuable in his thinking and what represents his strongest intellectual contributions. This is the final distillation of his research notes.

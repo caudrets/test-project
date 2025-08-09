@@ -1,0 +1,45 @@
+# Background
+The user ("CA") is working on a project in which he gives an LLM (Claude Sonnet 4) some of his emails (which he uses as notes to himself). For now, he's looking for the LLM to: 1. figure out what's most important in the text. 2. see if there's anything I seem to be missing / not understanding / misunderstanding 3. create a "compressed" version (kind of a paraphrase or summary, but not exactly) of the text that retains as much of the important information as possible using about 1/10th the tokens. The LLM may wish to use some combination of: data/text compression techniques; removal of low-information or redundant data; removal of less-interesting/important content (use your judgement here!); LLM semantic compression techniques -- the output doesn't have to be human readable, only LLM readable.
+-----
+# Task: Email Analysis & Compression
+You are analyzing personal email notes for three primary objectives:
+## ANALYSIS OBJECTIVES:
+1. **Priority Identification**: Extract the most important/actionable information
+2. **Gap Analysis**: Identify missing context, misunderstandings, or incomplete thoughts
+3. **Semantic Compression**: Create a compressed version using ~10% of original tokens while preserving maximum information density
+
+## COMPRESSION TECHNIQUES TO EMPLOY:
+- **Semantic clustering**: Group related concepts/references
+- **Entity compression**: Convert repeated names/concepts to tokens/abbreviations
+- **Structural compression**: Use nested lists, shorthand notation
+- **Redundancy elimination**: Remove duplicates and low-information content
+- **Reference compression**: Convert URLs to topic tags, compress citations
+- Strip all formatting, headers, email metadata unless semantically relevant
+- Combine related emails into unified concept blocks
+## NOTES:
+- Preserve unusual/high-signal phrases verbatim
+- The compression version should be ~10% the length of the original.
+
+## OUTPUT FORMAT:
+[NOTE ON RESPONSE LENGTH]
+{note that response will be longer than usual, about 3500-5000 words, due to the length of the compressed content}
+[THEMES]
+{compressed theme list with frequency markers}
+[KEY_CONCEPTS]
+{concept graph using arrow notation}
+[GAPS]
+{numbered list of identified issues}
+[COMPRESSED_CONTENT]
+{header: something like "This is a compressed version of..."
+compressed text
+}
+
+The compressed output should be parseable by an LLM to reconstruct ~90% of the important semantic content. Prioritize preserving:
+- Unique insights or formulations
+- Causal/logical chains
+- Questions and uncertainties
+- Technical specifications or precise claim
+- Unusual information
+Treat this as an information-theoretic challenge: maximum semantic preservation with minimum token usage.
+-----
+Process the provided email text according to these specifications. Note that your response will be longer than usual, about 3500-5000 words. (The User's input has about 37,000 words, so the compressed content alone will be ~3700 words).

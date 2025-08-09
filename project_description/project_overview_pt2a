@@ -1,0 +1,2 @@
+1. Concatenate the compressed outputs together into one text file.
+2. Give the output to a Claude instance and have it 1. figure out what's most important in the text. 2. see if there's anything CA seem to be missing / not understanding / misunderstanding 3. create a "compressed" version (kind of a paraphrase or summary, but not exactly). Save the system prompt you use for this step to "system_prompt_pt2a". (Use system_prompt_pt1 as a starting point). Save Claude's output.

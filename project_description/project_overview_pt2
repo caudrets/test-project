@@ -1,0 +1,5 @@
+1. Concatenate the compressed outputs together into one text file.
+
+2. Give this text file to a Claude instance and have it organize the text. Structural text like "[KEY_CONCEPTS]" and meta-data like "This response will be approximately 4,500 words due to the extensive compressed content from the original 37,000-word email collection" can be deleted. Repetitive text can be deleted. No other text should be deleted -- this is an organization step, not a summary step. Give the Claude instance these instructions, as well as a general overview of this project, in the system prompt.
+
+3. Give the output -- "the organized text" -- to a Claude instance and have it 1. figure out what's most important in the text. 2. see if there's anything I seem to be missing / not understanding / misunderstanding 3. create a "compressed" version (kind of a paraphrase or summary, but not exactly). Save the system prompt you use for this step to "system_prompt_pt2".
